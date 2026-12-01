@@ -1,0 +1,7 @@
+{
+  "name": "Meridian Launch",
+  "description": "An independent token launch interface on GIWA Sepolia, built using Ammora Protocol.",
+  "website": "",
+  "network": "GIWA Sepolia",
+  "protocol": "Ammora Protocol"
+}
